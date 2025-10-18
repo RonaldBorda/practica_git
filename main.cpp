@@ -2,6 +2,6 @@
 using namespace std;
 
 int main(){
-    cout<<"hola tontito";
+    cout<<"version 1";
     return 0;
 }
