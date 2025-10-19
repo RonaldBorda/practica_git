@@ -2,6 +2,6 @@
 using namespace std;
 
 int main(){
-    cout<<"hola tontito";
+    cout<<"Cambio realizado solo en la rama version-2";
     return 0;
 }
