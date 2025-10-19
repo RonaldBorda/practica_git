@@ -2,7 +2,6 @@
 using namespace std;
 
 int main(){
-    cout<<"hola tontito";
-    cout<<"aprendiendo git, pero que vas a saber tu ps";
+    cout<<"version 1, modificación y merge con la rama main";
     return 0;
 }
